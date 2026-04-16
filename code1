@@ -4,8 +4,8 @@ campaignTrail_temp.election_json = [
         "pk": 21,
         "fields": {
             "year": 1980,
-            "summary": "<p>A sham, a con, a rabblerouser, what haven't they called Spiro Agnew? The idea of Nixon's attack dog ever having a whiff at the presidential crown was hailed as a fairytale, at least until the bombardments of integrity fell on Washington. Then, they called his presidency entirely temporary and provisional, there being no shot of him ever touching the rings of victory in 1976. Then came an ever vengeful Wallace, emboldened by his near-miss assassination, preaching Dixie across the nation before being countered by a sudden change of heart by the gray-haired president. Perhaps, America could use a break this time around.</p>",
-            "image_url": "https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3Jvc2UtZ2FyZGVuLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6ODI4fSwidG9Gb3JtYXQiOiJhdmlmIn19",
+            "summary": "<p>A sham, a con, a rabblerouser, what haven't they called Spiro Agnew? The idea of Nixon's attack dog ever having a whiff at the presidential crown was hailed as a fairytale, at least until the bombardments of integrity fell on Washington. Then, they called his presidency entirely temporary and provisional, there being no shot of him ever touching the rings of victory in 1976. This idea was axed by an ever vengeful Wallace, emboldened by his near-miss assassination, preaching Dixie across the nation before being countered by a sudden change of heart by the now gray-haired president. With the malaise of the '70s seemingly winding down, perhaps America could use a break this time around.</p>",
+            "image_url": "https://i.imgur.com/KCXWiGM.png",
             "winning_electoral_vote_number": 270,
             "advisor_url": "https://www.jetsimon.com/public/static/images/dillon-stepien.jpg",
             "recommended_reading": "<a href=https://edition.cnn.com/2025/08/10/politics/gallery/a-history-of-the-white-house-rose-garden>The Grace of the Union</a>\n",
@@ -64,14 +64,14 @@ campaignTrail_temp.candidate_json = [
             "first_name": "George",
             "last_name": "Bush",
             "election": 21,
-            "party": "Democrat",
-            "state": "Delaware",
+            "party": "Republican",
+            "state": "Texas",
             "priority": 1,
-            "description": "<p>Joe Biden came back from the dead to win the Democratic Party's nomination, and seems to enter the campaign slightly ahead in the polls against incumbent Donald Trump. Emotions are running high, even more than usual, in this campaign. Can Biden live up to his promise to calm tensions, or will he be overwhelmed by events?</p>",
-            "color_hex": "#0000FF",
-            "secondary_color_hex": "#90C0FF",
+            "description": "<p><i><b>\"Y'know George, when those vultures in the press talked about all that hopelessness at first, I knew I had to try something different.\"</b></i></p>\n\n<p>George Bush's selection as vice president was no fluke by Agnew. Despite the power plays from men like Connally and Rockefeller's near-usurpation back in '76, it was Ford, ever the strategist, who saved the entire Agnew administration, with Bush's recommendation for the role playing a pivotal role in such. While initially being hailed as a reasonable conservative, his image would go on to evolve to one of a multi-tooled diplomat due his work in the United Nations, then being followed by his chairmanship of the Republican National Committee, at least before being outshined by his work in China, effectively cementing him as a core tenet of the inner workings of the party. This year shall be the time to prove himself to the American people themselves.</p>",
+            "color_hex": "#b5534a",
+            "secondary_color_hex": "#e0b1af",
             "is_active": 1,
-            "image_url": "https://www.jetsimon.com/public/static/images/joe-biden-2020.jpg",
+            "image_url": "https://i.imgur.com/aqzvJRH.png",
             "electoral_victory_message": "<h3>Congratulations! You have won the 2020 election.</h3><p>Things may have been closer and more contested than you hoped for, but the final result remains. Can you help bring the country back together after a tumultuous few years? Or will you be seen as a lame duck from the first day -- unable to keep the two wings of your party coordinated? Time will tell.</p>",
             "electoral_loss_message": "<h3>Sorry! You have lost the 2020 election.</h3><p>After an election in which many of your supporters claimed democracy itself was at stake, what happens now? Perhaps the party will need to go in a completely different direction in 2024. As for yourself, it seems that your long, illustrious political career has surely drawn to a close.</p>",
             "no_electoral_majority_message": "<h3>Sorry! You have lost the 2020 election.</h3><p>In spite of the 269-269 tie in the electoral college, Republicans control a majority of state delegations in the House of Representatives. After an election in which many of your supporters claimed democracy itself was at stake, what happens now? Perhaps the party will need to go in a completely different direction in 2024.</p>",
@@ -518,8 +518,8 @@ jet_data = {
     "windowColor": "#dae4df",
     "containerColor": "#5e96e1",
     "innerWindowColor": "#f3eef9",
-    "bannerImageUrl": "https://wamu.org/wp-content/uploads/images/attach/ap_8901220189_wide-c7ce5f628497aefbbdaa8eda180f015bdda1c34e-s800-c85-760x428.jpg",
-    "backgroundImageUrl": "",
+    "bannerImageUrl": "https://i.imgur.com/6NbRfpz.png",
+    "backgroundImageUrl": "https://i.imgur.com/3SRRQbj.png",
     "gameTitle": "The Rose Gardens, 1980",
     "customQuote": "\"I believe in a thousand points of light, across the nation doing good\"",
     "endingTextColor": "#000000"
@@ -569,8 +569,8 @@ const theme = nct_stuff.themes[nct_stuff.selectedTheme];
 theme.coloring_title     = "#135e44";
 theme.coloring_window    = "#dae4df";
 theme.coloring_container = "#5e96e1";
-theme.header_image = "https://wamu.org/wp-content/uploads/images/attach/ap_8901220189_wide-c7ce5f628497aefbbdaa8eda180f015bdda1c34e-s800-c85-760x428.jpg";
-theme.body_background = "";
+theme.header_image = "https://i.imgur.com/6NbRfpz.png";
+theme.body_background = "https://i.imgur.com/3SRRQbj.png";
 
 applyTheme(theme);
 //#endcode
